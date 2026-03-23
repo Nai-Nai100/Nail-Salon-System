@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Sent</title>
+    <!-- Include Remixicon for the close icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex; /* Make modal visible by default */
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            border-radius: 8px;
+            max-width: 400px;
+            width: 100%;
+            padding: 24px;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            color: #666;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 24px;
+        }
+
+        .modal-close:hover {
+            color: #333;
+        }
+
+        .modal-body {
+            text-align: center;
+        }
+
+        .modal-icon {
+            width: 64px;
+            height: 64px;
+            background-color: rgba(255, 105, 180, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+        }
+
+        .modal-icon i {
+            color: #ff69b4;
+            font-size: 32px;
+        }
+
+        .modal-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .modal-text {
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSuccessModal()">
+                <i class="ri-close-line"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-icon">
+                    <i class="ri-mail-send-line"></i>
+                </div>
+                <h3 class="modal-title">Message Sent!</h3>
+                <p class="modal-text">Thank you for contacting us. We'll get back to you shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Function to close the modal
+        function closeSuccessModal() {
+            window.location.href = "contactus.php"; // Redirect back to the contact page
+        }
+    </script>
+</body>
+
+</html>

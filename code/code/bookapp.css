@@ -1,0 +1,495 @@
+/* General Styles */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #f9fafb;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* Main Content */
+.main-content {
+    padding-top: 96px;
+    padding-bottom: 64px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.breadcrumb-link {
+    color: #6b7280;
+    text-decoration: none;
+}
+
+.breadcrumb-current {
+    color: #ff69b4;
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    display: flex;
+    gap: 32px;
+}
+
+.content-left {
+    flex: 2;
+}
+
+.content-right {
+    flex: 1;
+    position: sticky;
+    top: 96px;
+    height: fit-content;
+}
+
+/* Grid Container */
+.grid-container {
+    display: grid;
+    gap: 32px;
+}
+
+.content-left {
+    grid-column: span 2;
+}
+
+.content-right {
+    grid-column: span 1;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.card h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+/* Service Grid */
+/* Service Scroll Container */
+.service-scroll-container {
+    overflow-x: auto;
+    /* Enable horizontal scrolling */
+    white-space: nowrap;
+    /* Prevent wrapping of service cards */
+    scrollbar-width: thin;
+    /* For Firefox */
+    scrollbar-color: #ff69b4 #f1f1f1;
+    /* For Firefox */
+    padding-bottom: 16px;
+    /* Add space for scrollbar */
+}
+
+.service-scroll-container::-webkit-scrollbar {
+    height: 8px;
+    /* Height of the scrollbar */
+}
+
+.service-scroll-container::-webkit-scrollbar-thumb {
+    background-color: #ff69b4;
+    /* Color of the scrollbar thumb */
+    border-radius: 4px;
+    /* Rounded corners */
+}
+
+.service-scroll-container::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+    /* Color of the scrollbar track */
+}
+
+/* Service Grid */
+.service-grid {
+    display: inline-flex;
+    gap: 16px;
+    /* Remove this line: overflow: hidden; */
+    width: 550px;
+}
+/* Service Card */
+.service-card {
+    flex: 0 0 calc(33.33% - 20px);
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #e5e7eb;
+}
+
+.service-card:hover {
+
+    border-color: #ff69b4;
+}
+
+.service-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.service-card p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Date and Time Grid */
+.date-scroll-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 16px 0;
+    scrollbar-width: thin;
+    /* For Firefox */
+    scrollbar-color: #ff69b4 #f1f1f1;
+    /* For Firefox */
+}
+
+.date-scroll-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.date-scroll-container::-webkit-scrollbar-thumb {
+    background-color: #ff69b4;
+    border-radius: 4px;
+}
+
+.date-scroll-container::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+}
+
+.date-grid {
+    display: flex;
+    gap: 21px;
+    padding: 0 16px;
+}
+
+.date-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 60px;
+    height: 80px;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    color: #333;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    scroll-snap-align: start;
+    transition: all 0.3s ease;
+}
+
+.date-cell.available:hover {
+    background-color: #ff69b4;
+    color: #fff;
+}
+
+.date-cell.selected {
+    background-color: #ff69b4;
+    color: #fff;
+}
+
+.date-cell .weekday {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.date-cell .date {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.time-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding: 16px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    /* For Firefox */
+    scrollbar-color: #ff69b4 #f1f1f1;
+    /* For Firefox */
+}
+
+.time-grid::-webkit-scrollbar {
+    height: 8px;
+}
+
+.time-grid::-webkit-scrollbar-thumb {
+    background-color: #ff69b4;
+    border-radius: 4px;
+}
+
+.time-grid::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+}
+
+.time-slot {
+    flex: 1 1 80px;
+    max-width: 100px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.time-slot.available:hover {
+    background-color: #ff69b4;
+    color: #fff;
+}
+
+.time-slot.selected {
+    background-color: #ff69b4;
+    color: #fff;
+}
+
+/* Stylist Grid */
+.stylist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.stylist-card {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.stylist-card:hover {
+    border-color: #ff69b4;
+}
+
+.stylist-card img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin-right: 16px;
+}
+
+.stylist-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.stylist-card p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Size of Nail */
+.size {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    background-color: white;
+    transition: all 0.3s ease;
+    width: 100px;
+}
+
+.size:hover {
+    border-color: #ff69b4;
+    background-color: #ffe4f2;
+}
+
+.size.selected {
+    background-color: #ff69b4;
+    color: white;
+    border-color: #ff69b4;
+}
+
+/* Shape of Nail */
+.shap {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.shap:hover {
+    border-color: #ff69b4;
+    background-color: #ffe4f2;
+}
+
+.shap.selected {
+    background-color: #ff69b4;
+    color: white;
+    border-color: #ff69b4;
+}
+
+/* Art */
+.art-container {
+    display: grid;
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+    grid-auto-columns: calc(100% / 4);
+    overflow-x: auto;
+    gap: 16px;
+    padding: 16px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    /* For Firefox */
+    scrollbar-color: #ff69b4 #f1f1f1;
+    /* For Firefox */
+}
+
+.art-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.art-container::-webkit-scrollbar-thumb {
+    background-color: #ff69b4;
+    border-radius: 4px;
+}
+
+.art-container::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+}
+
+.art {
+    scroll-snap-align: start;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    height: 150px;
+}
+
+.art img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 8px;
+}
+
+.art p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.art:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Booking Summary */
+.booking-summary {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    position: sticky;
+    top: 96px;
+}
+
+.summary-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.confirm-button {
+    width: 100%;
+    background-color: #ff69b4;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.confirm-button:hover {
+    background-color: rgba(255, 105, 180, 0.9);
+}
+
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .content-right {
+        position: relative;
+        top: 0;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-summary {
+        position: relative;
+        top: 0;
+    }
+}

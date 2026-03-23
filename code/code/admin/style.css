@@ -1,0 +1,112 @@
+/* Main Dashboard Container */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.chart-dashboard-container {
+    font-family: 'Playfair Display', sans-serif;
+    max-width: 1500px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+/* Chart Header Styling */
+.chart-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.chart-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.chart-header h2 {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    margin-top: 0;
+}
+
+/* Chart Wrapper */
+.chart-wrapper {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+/* Chart Canvas */
+#appointmentChart {
+    width: 100% !important;
+    height: 380px !important;
+}
+
+/* Legend Styling */
+.chart-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+}
+
+.legend-color {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    margin-right: 6px;
+    display: inline-block;
+}
+
+/* Color coding for your specific services */
+.legend-extensions { background-color: rgba(153, 102, 255, 0.7); }
+.legend-manicure { background-color: rgba(75, 192, 192, 0.7); }
+.legend-pedicure { background-color: rgba(54, 162, 235, 0.7); }
+.legend-other { background-color: rgba(201, 203, 207, 0.7); }
+
+/* Y-axis label styling */
+.y-axis-label {
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 15px;
+    }
+    
+    .chart-header h1 {
+        font-size: 20px;
+    }
+    
+    .chart-header h2 {
+        font-size: 14px;
+    }
+    
+    #appointmentChart {
+        height: 300px !important;
+    }
+    
+    .chart-legend {
+        gap: 10px;
+        justify-content: flex-start;
+    }
+    
+    .legend-item {
+        font-size: 12px;
+    }
+}

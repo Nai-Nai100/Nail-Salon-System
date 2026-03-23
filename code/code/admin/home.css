@@ -1,0 +1,232 @@
+/* Base styles */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    background-color: #FFF5F7;
+}
+
+/* Container styles */
+.form-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.form-box {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 28rem;
+}
+
+/* Header styles */
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.25rem;
+    color: #FF69B4;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-text {
+    color: #4B5563;
+}
+
+/* Tabs styles */
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.tab-button {
+    padding: 0.5rem 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 9999px;
+    margin-left: 0.5rem;
+}
+
+.tab-button.active {
+    background-color: #FF69B4;
+    color: white;
+}
+
+.tab-button.inactive {
+    color: #4B5563;
+}
+
+/* Form styles */
+.form {
+    display: none;
+}
+
+.form.visible {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 400px;
+}
+
+.input-icon {
+    position: absolute;
+    left: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9CA3AF;
+    pointer-events: none;
+}
+
+.input {
+    width: 100%;
+    padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #FF69B4;
+}
+
+/* Password visibility toggle */
+.show-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* Checkbox styles */
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.custom-checkbox {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #E5E7EB;
+    border-radius: 4px;
+    position: relative;
+}
+
+input[type="checkbox"]:checked + .custom-checkbox {
+    background-color: #FF69B4;
+    border-color: #FF69B4;
+}
+
+input[type="checkbox"]:checked + .custom-checkbox::after {
+    content: '✓';
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Button styles */
+.btn {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-primary {
+    background-color: #FF69B4;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: rgba(255, 105, 180, 0.9);
+}
+
+.btn-outline {
+    border: 1px solid #E5E7EB;
+    background-color: white;
+}
+
+.btn-outline:hover {
+    background-color: #F9FAFB;
+}
+
+/* Utility classes */
+.hidden {
+    display: none;
+}
+
+.text-primary {
+    color: #FF69B4;
+}
+
+.text-primary:hover {
+    color: rgba(255, 105, 180, 0.8);
+}
+
+.text-sm {
+    font-size: 0.875rem;
+}
+
+.text-gray-600 {
+    color: #4B5563;
+}
+
+.form {
+    display: none;
+}
+
+.form.visible {
+    display: block;
+}
+
+/* File Upload Styles */
+.file-upload-wrapper {
+    width: 90%;
+    margin: 15px 0;
+}
+
+.file-upload-label {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: rgba(255, 105, 180, 0.8);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    text-align: center;
+    width: 100%;
+    border: 1px solid #ddd;
+}
+
+.file-upload-label:hover {
+    background-color: #e0e0e0;
+}
+
+.file-upload-input {
+    display: none;
+}
+
+/* Remove the table row styles since we're using div */
+tr, td {
+    display: block;
+    width: 100%;
+}

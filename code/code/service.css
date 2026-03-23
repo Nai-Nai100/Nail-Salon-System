@@ -1,0 +1,257 @@
+
+
+/* Global Styles */
+/* body {
+   
+    font-family: 'Playfair Display', serif;
+    background-color: #f9fafb;
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar {
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 50;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+}
+
+.navbar-logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 24px;
+    color: #ff69b4;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-link {
+    padding: 8px 12px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-link.active {
+    color: #ff69b4;
+    border-bottom: 2px solid #ff69b4;
+}
+
+
+.main-content {
+    padding-top: 96px;
+    padding-bottom: 64px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    color: #6b7280;
+    margin-bottom: 32px;
+}
+
+.breadcrumb a {
+    color: #6b7280;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #ff69b4;
+}
+
+.breadcrumb i {
+    margin: 0 8px;
+    color: #9ca3af;
+}
+
+
+.service-tabs {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 32px;
+}
+
+.tab-buttons {
+    display: flex;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.tab-buttons button {
+    flex: 1;
+    padding: 16px 24px;
+    color: #6b7280;
+    font-weight: 600;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.tab-buttons button.active {
+    color: #ff69b4;
+    border-bottom: 2px solid #ff69b4;
+}
+
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.service-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+    position: relative;
+}
+
+.service-card-content h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+}
+
+.service-card-content p {
+    margin: 0.25rem 0;
+}
+
+.service-card-content p:nth-child(2) {
+    color: #7b7f87;
+    font-size: 0.875rem;
+}
+
+.service-card-content p:nth-child(3) {
+    color: #FF69B4;
+    font-weight: 600;
+}
+
+.service-card-content button {
+    width: 100%;
+    background-color: #FF69B4;
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    margin-top: auto; 
+}
+
+.service-card-content button:hover {
+    opacity: 0.9;
+}
+
+.footer {
+    background-color: #111827;
+    color: white;
+    padding: 48px 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+}
+
+.footer h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.footer p, .footer ul {
+    color: #9ca3af;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer ul li a {
+    color: #9ca3af;
+    text-decoration: none;
+}
+
+.footer ul li a:hover {
+    color: white;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom {
+    border-top: 1px solid #374151;
+    padding-top: 24px;
+    text-align: center;
+    color: #9ca3af;
+} */
